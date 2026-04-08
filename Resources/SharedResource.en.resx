@@ -1,0 +1,411 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About_BuySell" xml:space="preserve">
+    <value>Here you can easily search, find, and buy the vehicle you are interested in, or post an ad to sell your own car.</value>
+  </data>
+  <data name="About_History" xml:space="preserve">
+    <value>Since 1995, we have been connecting drivers and vehicles, continuously improving our community.</value>
+  </data>
+  <data name="About_Intro" xml:space="preserve">
+    <value>Welcome to the official website of Used Cars "Zoki".</value>
+  </data>
+  <data name="About_Mission" xml:space="preserve">
+    <value>Our mission is to help everyone find their perfect travel partner — a reliable car at the right price.</value>
+  </data>
+  <data name="AddAd_Header" xml:space="preserve">
+    <value>➕ Add Listing:</value>
+  </data>
+  <data name="AddAd_Success" xml:space="preserve">
+    <value>You have successfully added your ad:</value>
+  </data>
+  <data name="AddAd_Title" xml:space="preserve">
+    <value>Add Ad</value>
+  </data>
+  <data name="Address_Label" xml:space="preserve">
+    <value>Address:</value>
+  </data>
+  <data name="Address_Value" xml:space="preserve">
+    <value>Bulevar Kralja Zorana 123, Belgrade</value>
+  </data>
+  <data name="Ads_Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="Ads_BrandModel" xml:space="preserve">
+    <value>Brand / Model</value>
+  </data>
+  <data name="Ads_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Ads_Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Ads_Header" xml:space="preserve">
+    <value>Ads</value>
+  </data>
+  <data name="Ads_None" xml:space="preserve">
+    <value>There are currently no posted ads!</value>
+  </data>
+  <data name="Ads_Year" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="Button_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Contact_Info_Header" xml:space="preserve">
+    <value>Contact Information</value>
+  </data>
+  <data name="Contact_Welcome" xml:space="preserve">
+    <value>Welcome to the contact page of {0}</value>
+  </data>
+  <data name="Details_BackToList" xml:space="preserve">
+    <value>Back to list</value>
+  </data>
+  <data name="Details_BodyType" xml:space="preserve">
+    <value>Body type</value>
+  </data>
+  <data name="Details_Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="Details_Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Details_EngineSize" xml:space="preserve">
+    <value>Engine size</value>
+  </data>
+  <data name="Details_Fuel" xml:space="preserve">
+    <value>Fuel</value>
+  </data>
+  <data name="Details_Power" xml:space="preserve">
+    <value>Power</value>
+  </data>
+  <data name="Details_Price" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="Details_Year" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="Email_Label" xml:space="preserve">
+    <value>Email:</value>
+  </data>
+  <data name="Error_DevModeHeader" xml:space="preserve">
+    <value>Development Mode</value>
+  </data>
+  <data name="Error_DevModeInfo1" xml:space="preserve">
+    <value>Switching to the Development environment will display more detailed information about the error that occurred.</value>
+  </data>
+  <data name="Error_DevModeInfo2" xml:space="preserve">
+    <value>It can result in displaying sensitive information from exceptions to end users. For local debugging, enable the Development environment by setting the ASPNETCORE_ENVIRONMENT variable to Development and restarting the app.</value>
+  </data>
+  <data name="Error_DevModeWarning1" xml:space="preserve">
+    <value>The Development environment shouldn't be enabled for deployed applications.</value>
+  </data>
+  <data name="Error_Header" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>An error occurred while processing your request.</value>
+  </data>
+  <data name="Error_RequestId" xml:space="preserve">
+    <value>Request ID:</value>
+  </data>
+  <data name="Home_Intro" xml:space="preserve">
+    <value>Browse our selection of used cars or add your own ad quickly and easily.</value>
+  </data>
+  <data name="Home_Title" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Home_Welcome" xml:space="preserve">
+    <value>Welcome!</value>
+  </data>
+  <data name="Hours_Header" xml:space="preserve">
+    <value>Working hours</value>
+  </data>
+  <data name="Hours_Saturday" xml:space="preserve">
+    <value>Saturday: 09:00 - 14:00</value>
+  </data>
+  <data name="Hours_Sunday" xml:space="preserve">
+    <value>Sunday: Closed</value>
+  </data>
+  <data name="Hours_Weekdays" xml:space="preserve">
+    <value>Monday - Friday: 09:00 - 18:00</value>
+  </data>
+  <data name="Invalid_Godiste" xml:space="preserve">
+    <value>The year is out of valid range.</value>
+  </data>
+  <data name="Label_BodyType" xml:space="preserve">
+    <value>Body type:</value>
+  </data>
+  <data name="Label_Brand" xml:space="preserve">
+    <value>Brand:</value>
+  </data>
+  <data name="Label_Contact" xml:space="preserve">
+    <value>Contact:</value>
+  </data>
+  <data name="Label_Description" xml:space="preserve">
+    <value>Description:</value>
+  </data>
+  <data name="Label_EngineSize" xml:space="preserve">
+    <value>Engine size:</value>
+  </data>
+  <data name="Label_Fuel" xml:space="preserve">
+    <value>Fuel:</value>
+  </data>
+  <data name="Label_Model" xml:space="preserve">
+    <value>Model:</value>
+  </data>
+  <data name="Label_Power" xml:space="preserve">
+    <value>Power:</value>
+  </data>
+  <data name="Label_Price" xml:space="preserve">
+    <value>Price:</value>
+  </data>
+  <data name="Label_Year" xml:space="preserve">
+    <value>Year:</value>
+  </data>
+  <data name="Manage_Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Manage_ExternalLogins" xml:space="preserve">
+    <value>External logins</value>
+  </data>
+  <data name="Manage_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Manage_PersonalData" xml:space="preserve">
+    <value>Personal data</value>
+  </data>
+  <data name="Manage_Profile" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Manage_TwoFactor" xml:space="preserve">
+    <value>Two-factor authentication</value>
+  </data>
+  <data name="Message_Deleted" xml:space="preserve">
+    <value>The ad has been successfully deleted.</value>
+  </data>
+  <data name="Nav_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Nav_AddAd" xml:space="preserve">
+    <value>➕ Add Listing</value>
+  </data>
+  <data name="Nav_Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="Nav_Hello" xml:space="preserve">
+    <value>Hello {0}!</value>
+  </data>
+  <data name="Nav_Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Nav_Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="Nav_Logout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="Nav_ManageProfile" xml:space="preserve">
+    <value>Manage your profile</value>
+  </data>
+  <data name="Nav_Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="Note_Body" xml:space="preserve">
+    <value>For any questions related to vehicles, listings, and purchases, contact us by phone or email.</value>
+  </data>
+  <data name="Note_Header" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="Phone_Label" xml:space="preserve">
+    <value>Phone:</value>
+  </data>
+  <data name="Profile_LanguageLabel" xml:space="preserve">
+    <value>Preferred language</value>
+  </data>
+  <data name="Profile_LanguagePlaceholder" xml:space="preserve">
+    <value>Enter your preferred language code (e.g. en, sr-Latn-RS, de-DE)</value>
+  </data>
+  <data name="Profile_PhoneLabel" xml:space="preserve">
+    <value>Phone number</value>
+  </data>
+  <data name="Profile_PhonePlaceholder" xml:space="preserve">
+    <value>Please enter your phone number.</value>
+  </data>
+  <data name="Profile_SaveButton" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Profile_Title" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Profile_UsernameLabel" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="Profile_UsernamePlaceholder" xml:space="preserve">
+    <value>Please choose your username.</value>
+  </data>
+  <data name="Required_Cena" xml:space="preserve">
+    <value>Please enter the price.</value>
+  </data>
+  <data name="Required_Godiste" xml:space="preserve">
+    <value>Please provide the year of manufacture.</value>
+  </data>
+  <data name="Required_Gorivo" xml:space="preserve">
+    <value>Please specify the fuel type.</value>
+  </data>
+  <data name="Required_Karoserija" xml:space="preserve">
+    <value>Please specify the car body type.</value>
+  </data>
+  <data name="Required_Kontakt" xml:space="preserve">
+    <value>Please provide your contact information.</value>
+  </data>
+  <data name="Required_Marka" xml:space="preserve">
+    <value>Please provide the car brand.</value>
+  </data>
+  <data name="Required_Model" xml:space="preserve">
+    <value>Please provide the car model.</value>
+  </data>
+  <data name="Required_Opis" xml:space="preserve">
+    <value>Please provide a description.</value>
+  </data>
+  <data name="Required_Snaga" xml:space="preserve">
+    <value>Please provide the engine power.</value>
+  </data>
+  <data name="Required_Zapremina" xml:space="preserve">
+    <value>Please provide the engine capacity.</value>
+  </data>
+  <data name="SiteName" xml:space="preserve">
+    <value>Used Cars *Zoki*</value>
+  </data>
+  <data name="Site_Footer" xml:space="preserve">
+    <value>Zoki</value>
+  </data>
+  <data name="Site_Title" xml:space="preserve">
+    <value>Used Cars *Zoki*</value>
+  </data>
+  <data name="Title_About" xml:space="preserve">
+    <value>About Us</value>
+  </data>
+  <data name="Title_Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="Title_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+</root>

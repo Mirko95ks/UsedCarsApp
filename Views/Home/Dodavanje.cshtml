@@ -1,0 +1,101 @@
+﻿@model UsedCarsApp.Models.Auto
+@using UsedCarsApp.Models
+@using UsedCarsApp
+@inject Microsoft.Extensions.Localization.IStringLocalizer<SharedResource> L
+
+@{
+    ViewBag.Title = L["AddAd_Title"];
+}
+
+@section Scripts {
+    <script type="text/javascript" src="~/lib/jquery/dist/jquery.js"></script>
+}
+
+<div class="row">
+    <div class="col">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <h3>@L["AddAd_Header"]</h3>
+                    </div>
+                    <div class="card-body">
+                        @using (Html.BeginForm("Dodavanje", "Home", FormMethod.Post))
+                        {
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Marka, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Marka, L["Label_Brand"])
+                                @Html.ValidationMessageFor(m => m.Marka)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Model, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Model, L["Label_Model"])
+                                @Html.ValidationMessageFor(m => m.Model)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Godiste, null, new { @class = "form-control", type = "date", Value = "2010-01-01" })
+                                @Html.LabelFor(m => m.Godiste, L["Label_Year"])
+                                @Html.ValidationMessageFor(m => m.Godiste)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Zapremina, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Zapremina, L["Label_EngineSize"])
+                                @Html.ValidationMessageFor(m => m.Zapremina)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Snaga, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Snaga, L["Label_Power"])
+                                @Html.ValidationMessageFor(m => m.Snaga)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Gorivo, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Gorivo, L["Label_Fuel"])
+                                @Html.ValidationMessageFor(m => m.Gorivo)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Karoserija, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Karoserija, L["Label_BodyType"])
+                                @Html.ValidationMessageFor(m => m.Karoserija)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Opis, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Opis, L["Label_Description"])
+                                @Html.ValidationMessageFor(m => m.Opis)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Cena, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Cena, L["Label_Price"])
+                                @Html.ValidationMessageFor(m => m.Cena)
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                @Html.TextBoxFor(m => m.Kontakt, null, new { @class = "form-control", autocomplete = "off" })
+                                @Html.LabelFor(m => m.Kontakt, L["Label_Contact"])
+                                @Html.ValidationMessageFor(m => m.Kontakt)
+                            </div>
+
+                            <input class="btn btn-primary" type="submit" value="@L["Button_Add"]" />
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @if (TempData["Marka"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                @L["AddAd_Success"]
+                <strong>@TempData["Marka"]</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+    </div>
+</div>

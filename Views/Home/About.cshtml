@@ -1,0 +1,29 @@
+﻿@using UsedCarsApp;
+@inject Microsoft.Extensions.Localization.IStringLocalizer<SharedResource> L
+
+@{
+    ViewData["Title"] = L["Title_About"];
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>@L["About_Intro"]</p>
+<p>@L["About_BuySell"]</p>
+<p>@L["About_History"]</p>
+<p>@L["About_Mission"]</p>
+<p id="message">Welcome to <i>Javascript</i></p>
+
+<script>
+    var counter = 0;
+    var htmlElement = document.getElementById("message");
+
+    htmlElement.addEventListener("click", function () {
+        if (counter %2 == 0){
+            htmlElement.style.color = "blue";
+        }
+        else {
+            htmlElement.style.color = "black";
+        }
+        counter++;
+    });
+</script>

@@ -1,0 +1,34 @@
+﻿@using UsedCarsApp
+@inject Microsoft.Extensions.Localization.IStringLocalizer<SharedResource> L
+
+@{
+    ViewData["Title"] = L["Title_Contact"];
+    var siteName = L["SiteName"];
+}
+
+<div class="container mt-4">
+    <h2>@siteName</h2>
+    <hr />
+    <p>
+        @L["Contact_Welcome", siteName]
+    </p>
+
+    <h4>@L["Contact_Info_Header"]</h4>
+    <ul>
+        <li><strong>@L["Phone_Label"]</strong> +381 64 123 4567</li>
+        <li><strong>@L["Email_Label"]</strong> kontakt@polovniautomobili-zoki.rs</li>
+        <li><strong>@L["Address_Label"]</strong> @L["Address_Value"]</li>
+    </ul>
+
+    <h4>@L["Hours_Header"]</h4>
+    <p>
+        @L["Hours_Weekdays"] <br />
+        @L["Hours_Saturday"] <br />
+        @L["Hours_Sunday"]
+    </p>
+
+    <h4>@L["Note_Header"]</h4>
+    <p>
+        @L["Note_Body"]
+    </p>
+</div>
